@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мой сайт</title>
+
+  <!-- Шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400&family=Caveat:wght@700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HERO -->
+<section
+  style="
+    min-height: 100vh;
+    background-image: url('img/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: #fff;
+  "
+>
+  <!-- затемнение фона -->
+  <div
+    style="
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.25);
+    "
+  ></div>
+
+  <section
+  style="
+    min-height: 100vh;
+    background-image: url('img/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    color: #fff;
+  "
+>
+  <!-- затемнение фона -->
+  <div
+    style="
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.25);
+    "
+  ></div>
+
+  <!-- HEADER (ВОТ ЗДЕСЬ) -->
+  <header style="position: relative; z-index: 2; background:#f6f1ec;">
+    <div
+      style="
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 22px 120px;
+
+        display: flex;
+        align-items: center;
+
+        font-family: 'Inter', sans-serif;
+      "
+    >
+      <!-- ЛОГО -->
+      <a
+        href="#"
+        style="
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          min-width: 220px;
+          text-decoration: none;
+          color: #111;
+          font-size: 20px;
+        "
+      >
+        <img src="img/logo.svg" alt="Пора в поход" style="height:40px;">
+      </a>
+
+      <!-- МЕНЮ -->
+      <nav
+        style="
+          display: flex;
+          gap: 48px;
+          justify-content: center;
+          flex: 1;
+          font-size: 18px;
+        "
+      >
+        <a href="#about" style="text-decoration:none;color:#111;">О нас</a>
+        <a href="#program" style="text-decoration:none;color:#111;">Программа тура</a>
+        <a href="#price" style="text-decoration:none;color:#111;">Стоимость</a>
+        <a href="#reviews" style="text-decoration:none;color:#111;">Отзывы</a>
+        <a href="#contacts" style="text-decoration:none;color:#111;">Контакты</a>
+      </nav>
+
+      <div style="min-width:220px;"></div>
+    </div>
+  </header>
+
+  <!-- HERO CONTENT (FIXED) -->
+<div
+  style="
+    position: absolute;
+    z-index: 2;
+
+    left: 0;
+    right: 0;
+    bottom: 70px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 26px;
+
+    text-align: center;
+    padding: 0 24px;
+  "
+>
+  <!-- стекло под заголовком -->
+  <div
+    style="
+      max-width: 980px;
+      width: 100%;
+      padding: 28px 34px;
+      border-radius: 26px;
+
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+
+      background: rgba(0, 0, 0, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 18px 60px rgba(0,0,0,0.25);
+    "
+  >
+    <h1
+      style="
+        font-family: 'Caveat', cursive;
+        font-weight: 700;
+        color: #fff;
+        margin: 0;
+
+        font-size: 78px;
+        line-height: 0.95;
+      "
+    >
+      Байкал.<br>Неизведанные территории.
+    </h1>
+  </div>
+
+  
+
+
+    <!-- Кнопка -->
+    <a
+  href="#contacts"
+  style="
+    background: #fff;
+    color: #111;
+
+    padding: 18px 52px;
+    border-radius: 999px;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 18px;
+    text-decoration: none;
+
+    box-shadow: 0 14px 36px rgba(0,0,0,0.22);
+  "
+>
+  Забронировать тур
+</a>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section
+  id="about"
+  style="
+    position: relative;
+    background: #f6f1ec;
+    padding: 160px 120px;
+    overflow: hidden;
+  "
+>
+  <!-- ВЕКТОРНЫЙ ФОН -->
+  <div
+    style="
+      position: absolute;
+      inset: -200px;
+      background-image: url('img/line.svg');
+      background-repeat: no-repeat;
+      background-size: 1600px;
+      background-position: left center;
+      opacity: 0.5;
+      pointer-events: none;
+    "
+  ></div>
+
+  <!-- КОНТЕНТ -->
+  <div
+    style="
+      position: relative;
+      z-index: 1;
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      gap: 120px;
+      align-items: center;
+    "
+  >
+    <!-- ТЕКСТ -->
+    <div style="max-width: 520px;">
+      <h2
+        style="
+          font-family: 'Caveat', cursive;
+          font-size: 36px;
+          font-weight: 400;
+          margin: 0 0 24px;
+          color: #111;
+        "
+      >
+        О нас
+      </h2>
+
+      <p
+        style="
+          font-family: 'Inter', sans-serif;
+          font-size: 24px;
+          line-height: 1.7;
+          color: #333;
+          margin: 0;
+        "
+      >
+        Привет! Ты попал на страницу нашего клуба «Пора в поход».
+        Мы занимаемся организацией горных и других пеших, водных и других походов.
+        В нашей команде только опытные инструктора, которые составляют маршруты таким образом,
+        чтобы путешествие было доступнее любителям активного отдыха.
+      </p>
+    </div>
+
+    <!-- ФОТО В КАПЛЕ -->
+    <div
+      style="
+        width: 420px;
+        height: 520px;
+        border-radius: 50% 50% 45% 55%;
+        overflow: hidden;
+        box-shadow: 0 30px 80px rgba(0,0,0,0.25);
+      "
+    >
+      <img
+        src="img/about.jpg"
+        alt="Путешествие"
+        style="
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+        "
+      >
+    </div>
+  </div>
+</section>
+<section
+  style="
+    width: 100%;
+    background: #ffc6cc;
+    padding: 20px 0;
+  "
+>
+  <div
+    style="
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 120px;
+      text-align: center;
+    "
+  >
+    <p
+      style="
+        margin: 0;
+
+        font-family: 'Caveat', cursive;
+        font-weight: 700;
+        font-size: 26px;
+        line-height: 1.35;
+
+        color: #111;
+      "
+    >
+      В походе мы не просто группа, а команда!
+      Поддерживаем друг друга, создаём хорошее настроение
+      и яркие воспоминания, а по вечерам устраиваем уютные
+      посиделки у костра.
+    </p>
+  </div>
+</section>
+
+</section>
+<section
+  id="program"
+  style="
+    background: #f6f1ec;
+    padding: 120px 0;
+  "
+>
+  <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px;">
+    <h2
+      style="
+        margin: 0 0 40px;
+        font-family: 'Caveat', cursive;
+        font-weight: 400;
+        font-size: 36px;
+        color: #111;
+      "
+    >
+      Программа тура
+    </h2>
+
+    <!-- КАРТОЧКА 1 -->
+   <div style="position: relative; margin-bottom: 120px;transform: translateX(160px);">
+      <img
+        src="img/tour-1.jpg"
+        alt=""
+        style="
+          width: 892px;
+          height: 520px;
+          object-fit: cover;
+          border-radius: 24px;
+          border: 4px solid #D0E596;
+          box-sizing: border-box;
+
+          display: block;
+        "
+      >
+      <div
+  style="
+    position: absolute;
+    right: 28px;
+    bottom: -32px;
+
+    width: 679px;
+
+    background: #cfe4a6;
+    border-radius: 14px;
+    padding: 16px;
+
+    box-sizing: border-box;
+
+    font-family: 'Inter', sans-serif;
+    color: #111;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+  "
+>
+  <div style="font-weight:700;font-size:24px;">
+    Прогулка по Ольхону
+  </div>
+
+  <div style="font-weight:400;font-size:20px;line-height:1.5;">
+          Самый большой и интересный остров. Именно здесь красивый прозрачный лед, который вы возможно видели в фильме "Лёд". 
+        </div>
+      </div>
+    </div>
+
+
+    <!-- КАРТОЧКА 2 -->
+    <div
+  style="
+    position: relative;
+    width: 892px;
+    margin: 0 auto 110px;transform: translateX(-160px);
+  "
+>
+
+  <div style="overflow:hidden;border-radius:24px;">
+    <img
+      src="img/tour-2.jpg"
+      alt=""
+      style="
+        width: 892px;
+        height: 520px;
+        object-fit: cover;
+        border: 4px solid #D0E596;
+        box-sizing: border-box;
+        display: block;
+      "
+    >
+  </div>
+
+ <div
+  style="position: absolute; right: 140px;
+    bottom: -32px;
+
+    width: 679px;
+
+    background: #cfe4a6;
+    border-radius: 14px;
+    padding: 16px;
+
+    box-sizing: border-box;
+
+    font-family: 'Inter', sans-serif;
+    color: #111;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+
+    transform: translateX(-150px);
+  "
+>
+  <div style="font-weight:700;font-size:24px;">
+    Гора Жим
+  </div>
+
+  <div style="font-weight:400;font-size:20px;line-height:1.5;">
+          Совершим восхождение на высшую точку острова Ольхон — гору Жима. Высота 1274 метра над уровнем моря.
+        </div>
+      </div>
+    </div>
+
+    <!-- КАРТОЧКА 3 -->
+   <div style="position: relative; margin-bottom: 60px;transform: translateX(160px)">
+      <img
+        src="img/tour-3.jpg"
+        alt=""
+        style="
+          width: 892px;
+          height: 520px;
+          object-fit: cover;
+          border-radius: 24px;
+          border: 4px solid #D0E596;
+          box-sizing: border-box;
+          display: block;
+        "
+      >
+      <div
+  style="
+    position: absolute;
+    right: 28px;
+    bottom: -32px;
+
+    width: 679px;
+
+    background: #cfe4a6;
+    border-radius: 14px;
+    padding: 16px;
+
+    box-sizing: border-box;
+
+    font-family: 'Inter', sans-serif;
+    color: #111;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+  "
+>
+  <div style="font-weight:700;font-size:24px;">
+    Катание на коньках
+  </div>
+
+  <div style="font-weight:400;font-size:20px;line-height:1.5;">
+          Зимой Байкал-ссамый большой каток в мире. Прокатимся по льду Байкала и сделаем фото на память.
+        </div>
+      </div>
+    </div>
+
+
+
+    <!-- КАРТОЧКА 4 -->
+<div style="position: relative;  width: 892px;
+    margin: 0 auto 110px;transform: translateX(-160px)
+  "
+>
+
+  <div style="overflow:hidden;border-radius:24px;">
+    <img
+      src="img/tour-4.jpg"
+      alt=""
+      style="
+        width: 892px;
+        height: 520px;
+        object-fit: cover;
+        border: 4px solid #D0E596;
+        box-sizing: border-box;
+        display: block;
+      "
+    >
+  </div>
+
+ <div
+  style="position: absolute; right: 140px;
+    bottom: -32px;
+
+    width: 679px;
+
+    background: #cfe4a6;
+    border-radius: 14px;
+    padding: 16px;
+
+    box-sizing: border-box;
+
+    font-family: 'Inter', sans-serif;
+    color: #111;
+
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    box-shadow: 0 16px 40px rgba(0,0,0,0.18);
+
+    transform: translateX(-150px);
+  "
+>
+  <div style="font-weight:700;font-size:24px;">
+    Знакомство с дикой природой
+  </div>
+
+  <div style="font-weight:400;font-size:20px;line-height:1.5;">
+          Увидим коренных жителей здешних мест- нерп. Мы знаем их любимые места для отдыха.
+        </div>
+      </div>
+    </div>
+    </div>
+    </div>
+
+    <!-- небольшой запас снизу, чтобы подплашка не упиралась -->
+    <div style="height: 40px;"></div>
+  </div>
+</section>
+<!-- PRICE -->
+<section
+  id="price"
+  style="
+    background: #6fb24a;
+    padding: 100px 120px;
+  "
+>
+  <div
+    style="
+      max-width: 1440px;
+      margin: 0 auto;
+
+      display: flex;
+      align-items: center;
+      gap: 146px;
+    "
+  >
+    <!-- Заголовок слева -->
+    <div
+      style="
+        font-family: 'Caveat', cursive;
+        font-weight: 700;
+        font-size: 36px;
+        color: #111;
+        white-space: nowrap;
+      "
+    >
+      Стоимость тура
+    </div>
+
+    <!-- Карточка справа -->
+    <div
+      style="
+        background: #f6f1ec;
+        border-radius: 16px;
+        padding: 28px 32px;
+        width: 520px;
+
+        font-family: 'Inter', sans-serif;
+        color: #111;
+      "
+    >
+      <div
+        style="
+          font-size: 32px;
+          font-weight: 700;
+          margin: 0 0 12px;
+        "
+      >
+        35&nbsp;000 рублей с человека
+      </div>
+
+      <div style="font-size: 14px; line-height: 1.6;">
+        Дополнительно оплачивается:<br>
+        — аренда ледоходов<br>
+        — питание в кафе во время трансфера<br>
+        — баня (по желанию)
+      </div>
+    </div>
+  </div>
+</section>
+<!-- INCLUDED -->
+<section
+  style="
+    background: #f6f1ec;
+    padding: 120px 120px;
+  "
+>
+  <div
+    style="
+      max-width: 1440px;
+      margin: 0 auto;
+    "
+  >
+    <!-- Заголовок -->
+    <h2
+      style="
+        font-family: 'Caveat', cursive;
+        font-weight: 700;
+        font-size: 36px;
+        margin: 0 0 48px;
+        color: #111;
+      "
+    >
+      Что входит в стоимость?
+    </h2>
+
+    <!-- Списки -->
+    <div
+      style="
+        display: flex;
+        justify-content: space-between;
+        gap: 160px;
+      "
+    >
+      <!-- Левая колонка -->
+      <div style="display:flex;flex-direction:column;gap:22px;">
+        <div style="display:flex;align-items:center;gap:14px;">
+          <img src="img/check.svg" alt="" style="width:26px;height:26px;">
+          <span style="font-family:'Inter',sans-serif;font-size:18px;">трансфер</span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px;">
+          <img src="img/check.svg" alt="" style="width:26px;height:26px;">
+          <span style="font-family:'Inter',sans-serif;font-size:18px;">размещение в гостевом доме</span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px;">
+          <img src="img/check.svg" alt="" style="width:26px;height:26px;">
+          <span style="font-family:'Inter',sans-serif;font-size:18px;">аренда снаряжения</span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px;">
+          <img src="img/check.svg" alt="" style="width:26px;height:26px;">
+          <span style="font-family:'Inter',sans-serif;font-size:18px;">гид-проводник</span>
+        </div>
+      </div>
+
+      <!-- Правая колонка -->
+      <div style="display:flex;flex-direction:column;gap:22px;">
+        <div style="display:flex;align-items:center;gap:14px;">
+          <img src="img/check.svg" alt="" style="width:26px;height:26px;">
+          <span style="font-family:'Inter',sans-serif;font-size:18px;">проживание в палатке</span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px;">
+          <img src="img/check.svg" alt="" style="width:26px;height:26px;">
+          <span style="font-family:'Inter',sans-serif;font-size:18px;">костровое питание</span>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:14px;">
+          <img src="img/check.svg" alt="" style="width:26px;height:26px;">
+          <span style="font-family:'Inter',sans-serif;font-size:18px;">проживание на метеостанции</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- REVIEWS -->
+<section
+  id="reviews"
+  style="
+    background: #f6f1ec;
+    padding: 120px 120px;
+  "
+>
+  <div
+    style="
+      max-width: 1440px;
+      margin: 0 auto;
+    "
+  >
+    <!-- Заголовок -->
+    <h2
+      style="
+        font-family: 'Caveat', cursive;
+        font-weight: 700;
+        font-size: 36px;
+        margin: 0 0 48px;
+        color: #111;
+      "
+    >
+      Отзывы
+    </h2>
+
+    <!-- Карточки -->
+    <div
+      style="
+        display: flex;
+        gap: 40px;
+      "
+    >
+      <!-- Карточка 1 -->
+      <div
+        style="
+          background: #cfe4a6;
+          border-radius: 24px;
+          padding: 20px;
+          width: 420px;
+
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+
+          font-family: 'Inter', sans-serif;
+          color: #111;
+        "
+      >
+        <div style="overflow:hidden;border-radius:16px;">
+          <img
+            src="img/review-1.jpg"
+            alt=""
+            style="
+              width: 100%;
+              height: 260px;
+              object-fit: cover;
+              display: block;
+            "
+          >
+        </div>
+
+        <div style="font-weight:700;font-size:18px;">
+          Марина Иванова
+        </div>
+
+        <div style="font-size:14px;line-height:1.6;">
+          Сделала себе подарок на день рождения и отправилась
+          в путешествие с «Тур Ногами». Понравилась организация
+          и компания. Благодаря ребятам, у меня теперь новые
+          друзья и красивая заст...
+        </div>
+      </div>
+
+      <!-- Карточка 2 -->
+      <div
+        style="
+          background: #cfe4a6;
+          border-radius: 24px;
+          padding: 20px;
+          width: 420px;
+
+          display: flex;
+          flex-direction: column;
+          gap: 16px;
+
+          font-family: 'Inter', sans-serif;
+          color: #111;
+        "
+      >
+        <div style="overflow:hidden;border-radius:16px;">
+          <img
+            src="img/review-2.jpg"
+            alt=""
+            style="
+              width: 100%;
+              height: 260px;
+              object-fit: cover;
+              display: block;
+            "
+          >
+        </div>
+
+        <div style="font-weight:700;font-size:18px;">
+          Глеб Анисимов
+        </div>
+
+        <div style="font-size:14px;line-height:1.6;">
+          Сделала себе подарок на день рождения и отправилась
+          в путешествие с «Тур Ногами». Понравилась организация
+          и компания. Благодаря ребятам, у меня теперь новые
+          друзья и красивая заст...
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- CONTACTS / FORM -->
+<section
+  id="contacts"
+  style="
+    background: #f6f1ec;
+    padding: 120px 120px;
+  "
+>
+  <div
+    style="
+      max-width: 1440px;
+      margin: 0 auto;
+
+      display: flex;
+      gap: 140px;
+      align-items: flex-start;
+    "
+  >
+    <!-- Левая часть -->
+    <div style="max-width: 420px;">
+      <h2
+        style="
+          font-family: 'Caveat', cursive;
+          font-weight: 700;
+          font-size: 36px;
+          margin: 0 0 16px;
+          color: #111;
+        "
+      >
+        Остались вопросы?
+      </h2>
+
+      <p
+        style="
+          font-family: 'Inter', sans-serif;
+          font-size: 14px;
+          line-height: 1.6;
+          margin: 0;
+          color: #111;
+          opacity: 0.8;
+        "
+      >
+        Заполни форму и мы свяжемся с тобой в ближайшее время)
+      </p>
+    </div>
+
+    <!-- Правая часть: форма -->
+    <form
+      action="https://formspree.io/f/mlgwrqpo"
+      method="POST"
+      style="
+        width: 520px;
+        font-family: 'Inter', sans-serif;
+        color: #111;
+      "
+    >
+      <label style="display:block; font-size:14px; font-weight:600; margin-bottom:8px;">
+        Имя
+      </label>
+      <input
+        name="name"
+        type="text"
+        placeholder="Иван"
+        required
+        style="
+          width: 100%;
+          height: 44px;
+          border-radius: 10px;
+          border: 1px solid #dfe7c7;
+          padding: 0 14px;
+          box-sizing: border-box;
+          outline: none;
+          margin-bottom: 18px;
+          background: #fff;
+        "
+      >
+
+      <label style="display:block; font-size:14px; font-weight:600; margin-bottom:8px;">
+        Телефон
+      </label>
+      <input
+        name="phone"
+        type="tel"
+        placeholder="+7 000 000 00 00"
+        required
+        style="
+          width: 100%;
+          height: 44px;
+          border-radius: 10px;
+          border: 1px solid #dfe7c7;
+          padding: 0 14px;
+          box-sizing: border-box;
+          outline: none;
+          margin-bottom: 18px;
+          background: #fff;
+        "
+      >
+
+      <label style="display:block; font-size:14px; font-weight:600; margin-bottom:8px;">
+        Почта
+      </label>
+      <input
+        name="email"
+        type="email"
+        placeholder="ivanov@mail.ru"
+        required
+        style="
+          width: 100%;
+          height: 44px;
+          border-radius: 10px;
+          border: 1px solid #dfe7c7;
+          padding: 0 14px;
+          box-sizing: border-box;
+          outline: none;
+          margin-bottom: 18px;
+          background: #fff;
+        "
+      >
+
+      <!-- Чекбокс -->
+      <label style="display:flex; gap:10px; align-items:flex-start; font-size:12px; line-height:1.4; margin: 8px 0 22px;">
+        <input type="checkbox" required style="width:18px;height:18px; margin-top:2px;">
+        <span>
+          Я даю свое согласие на обработку персональных данных в соответствии с Политикой конфиденциальности сервиса
+        </span>
+      </label>
+
+      <!-- Кнопка -->
+      <button
+        type="submit"
+        style="
+          background: #6fb24a;
+          color: #111;
+          border: none;
+          border-radius: 999px;
+          padding: 12px 26px;
+          cursor: pointer;
+          font-size: 14px;
+          box-shadow: 0 12px 28px rgba(0,0,0,0.18);
+          display: inline-block;
+          margin-left: auto;
+        "
+      >
+        Перезвоните мне
+      </button>
+    </form>
+  </div>
+</section>
+<!-- FOOTER -->
+<footer
+  style="
+    background: #6fb24a;
+    padding: 40px 120px;
+  "
+>
+  <div
+    style="
+      max-width: 1440px;
+      margin: 0 auto;
+
+      display: flex;
+      align-items: center;
+    "
+  >
+    <!-- Левая часть -->
+    <div
+      style="
+        display: flex;
+        align-items: center;
+        gap: 20px;
+
+        font-family: 'Inter', sans-serif;
+        color: #111;
+      "
+    >
+      <!-- Логотип -->
+      <img
+        src="img/logo-black.svg"
+        alt="Пора в поход"
+        style="width:56px;height:auto;"
+      >
+
+      <div>
+        <div
+          style="
+            font-size: 20px;
+            font-weight: 500;
+            margin-bottom: 4px;
+          "
+        >
+          8&nbsp;646&nbsp;333&nbsp;77&nbsp;77
+        </div>
+
+        <div style="font-size: 14px;">
+          <a
+            href="mailto:pora_vpoxod@mail.ru"
+            style="text-decoration:none;color:#111;"
+          >
+            pora_vpoxod@mail.ru
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
